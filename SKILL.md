@@ -376,7 +376,8 @@ https://yun.dknowc.cn/wlcb/ShenZhi-policy/#/knowledgebase/?id=XXX
 普通文本               → 仿宋_GB2312，三号
 ```
 
-**禁止使用列表、粗体、斜体、代码块、引用、分割线、链接。** 详见 `reference/output_guide.md` 第一节。
+**禁止在正文中使用列表、粗体、斜体、代码块、引用、分割线、链接。**  
+**但【知识专库链接】区必须保留原始 `https://` URL（每行一个，作为附录信息，不算正文链接样式）。** 详见 `reference/output_guide.md` 第一节。
 
 **命令：**
 
